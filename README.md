@@ -1,1 +1,1 @@
-# Principles-of-Marxism
+# 马克思主义原理
